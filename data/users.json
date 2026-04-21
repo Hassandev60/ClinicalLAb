@@ -1,0 +1,9 @@
+[
+  {
+    "id": "u-001",
+    "name": "Head Admin",
+    "email": "admin@lab.com",
+    "password": "$2b$10$mpSU2BlQmdzZWwXfJcgmV.i0TzL3o21i16WFrJxv.vta9Q3HNnPqe",
+    "role": "admin"
+  }
+]
